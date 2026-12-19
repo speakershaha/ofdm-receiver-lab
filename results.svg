@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 464" role="img" aria-labelledby="title desc">
+<title id="title">OFDM search work, edge acceptance and missing payload</title>
+<desc id="desc">Dense and branch decisions match on the main grid. Branch accepts fewer frames at both edges. Removing the payload leaves the training score unchanged.</desc>
+<rect width="1080" height="464" rx="16" fill="#f4f8fa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="38" fill="#486272" font-size="15" font-weight="700" text-anchor="start">01   MAIN GRID</text>
+<text x="574" y="38" fill="#486272" font-size="15" font-weight="700" text-anchor="start">02   SEARCH EDGE</text>
+<text x="32" y="76" fill="#102d42" font-size="25" font-weight="700" text-anchor="start">Timing × frequency candidates</text>
+<text x="574" y="76" fill="#102d42" font-size="25" font-weight="700" text-anchor="start">Accepted frames</text>
+<rect x="538" y="26" width="1" height="235" rx="0" fill="#cedde4"/>
+<text x="32" y="122" fill="#3464a4" font-size="18" font-weight="700" text-anchor="start">Dense</text>
+<rect x="116" y="105" width="284" height="21" rx="4" fill="#dce6ec"/>
+<rect x="116" y="105" width="284.00" height="21" rx="4" fill="#3464a4"/>
+<text x="507" y="123" fill="#102d42" font-size="19" font-weight="700" text-anchor="end">662,400</text>
+<text x="32" y="176" fill="#00786e" font-size="18" font-weight="700" text-anchor="start">Branch</text>
+<rect x="116" y="159" width="284" height="21" rx="4" fill="#dce6ec"/>
+<rect x="116" y="159" width="8.66" height="21" rx="4" fill="#00786e"/>
+<text x="507" y="177" fill="#102d42" font-size="19" font-weight="700" text-anchor="end">20,200</text>
+<text x="32" y="222" fill="#102d42" font-size="18" font-weight="700" text-anchor="start">384 paired frames  ·  identical decoded bits</text>
+<text x="32" y="252" fill="#486272" font-size="17" font-weight="400" text-anchor="start">24,851 errors / 1,290,240 bits per method</text>
+<text x="886" y="74" fill="#3464a4" font-size="16" font-weight="700" text-anchor="start">Dense</text>
+<text x="969" y="74" fill="#00786e" font-size="16" font-weight="700" text-anchor="start">Branch</text>
+<text x="574" y="127" fill="#102d42" font-size="18" font-weight="700" text-anchor="start">+8,499 Hz</text>
+<rect x="685" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="703" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="721" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="739" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="757" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="775" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="793" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="811" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="829" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="847" y="102" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="865" y="102" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="883" y="102" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="901" y="102" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="919" y="102" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="937" y="102" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="955" y="102" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<text x="1044" y="117" fill="#3464a4" font-size="17" font-weight="700" text-anchor="end">10/16</text>
+<rect x="685" y="125" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="703" y="125" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="721" y="125" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="739" y="125" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="757" y="125" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="775" y="125" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="793" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="811" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="829" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="847" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="865" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="883" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="901" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="919" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="937" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="955" y="125" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<text x="1044" y="140" fill="#00786e" font-size="17" font-weight="700" text-anchor="end">6/16</text>
+<text x="574" y="196" fill="#102d42" font-size="18" font-weight="700" text-anchor="start">−8,499 Hz</text>
+<rect x="685" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="703" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="721" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="739" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="757" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="775" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="793" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="811" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="829" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="847" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="865" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="883" y="171" width="14" height="16" rx="2" fill="#3464a4"/>
+<rect x="901" y="171" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="919" y="171" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="937" y="171" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="955" y="171" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<text x="1044" y="186" fill="#3464a4" font-size="17" font-weight="700" text-anchor="end">12/16</text>
+<rect x="685" y="194" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="703" y="194" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="721" y="194" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="739" y="194" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="757" y="194" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="775" y="194" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="793" y="194" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="811" y="194" width="14" height="16" rx="2" fill="#00786e"/>
+<rect x="829" y="194" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="847" y="194" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="865" y="194" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="883" y="194" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="901" y="194" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="919" y="194" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="937" y="194" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<rect x="955" y="194" width="14" height="16" rx="2" fill="#d7e2e9"/>
+<text x="1044" y="209" fill="#00786e" font-size="17" font-weight="700" text-anchor="end">8/16</text>
+<text x="574" y="252" fill="#486272" font-size="16" font-weight="400" text-anchor="start">Grey cells count rejected frames. Each erases 3,360 bits.</text>
+<rect x="16" y="282" width="1048" height="166" rx="12" fill="#102d42"/>
+<text x="36" y="315" fill="#a6c8d8" font-size="15" font-weight="700" text-anchor="start">03   NOISELESS PAYLOAD TEST</text>
+<text x="36" y="358" fill="#ffffff" font-size="24" font-weight="700" text-anchor="start">Same training score</text>
+<text x="36" y="395" fill="#85e4d0" font-size="19" font-weight="400" text-anchor="start">0.6838074   /   both accepted</text>
+<text x="443" y="344" fill="#ffffff" font-size="18" font-weight="700" text-anchor="start">Intact</text>
+<rect x="518" y="326" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="527" y="326" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="536" y="326" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="545" y="326" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="554" y="326" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="563" y="326" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="572" y="326" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="581" y="326" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="590" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="599" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="608" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="617" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="626" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="635" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="644" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="653" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="662" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="671" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="680" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="689" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="698" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="707" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="716" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="725" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="734" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="743" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="752" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="761" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="770" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="779" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="788" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="797" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="806" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="815" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="824" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<rect x="833" y="326" width="7" height="22" rx="1" fill="#9fbcfa"/>
+<text x="1036" y="344" fill="#ffffff" font-size="19" font-weight="700" text-anchor="end">0 bit errors</text>
+<text x="443" y="396" fill="#ffffff" font-size="18" font-weight="700" text-anchor="start">Cut</text>
+<rect x="518" y="378" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="527" y="378" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="536" y="378" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="545" y="378" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="554" y="378" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="563" y="378" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="572" y="378" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="581" y="378" width="7" height="22" rx="1" fill="#85e4d0"/>
+<rect x="590" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="599" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="608" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="617" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="626" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="635" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="644" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="653" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="662" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="671" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="680" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="689" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="698" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="707" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="716" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="725" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="734" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="743" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="752" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="761" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="770" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="779" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="788" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="797" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="806" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="815" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="824" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<rect x="833" y="378" width="7" height="22" rx="1" fill="#496275"/>
+<text x="1036" y="396" fill="#ffb690" font-size="19" font-weight="700" text-anchor="end">1,643 bit errors</text>
+<text x="518" y="429" fill="#c4dbe7" font-size="15" font-weight="400" text-anchor="start">8 training blocks    /    28 payload blocks</text>
+</g></svg>
