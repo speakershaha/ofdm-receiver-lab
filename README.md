@@ -29,6 +29,10 @@ The first three commands check the signal model, failure paths, all fixed counts
 - `node run.cjs --figure` rebuilds [results.svg](results.svg) from the measured counters. `--check-figure` compares it without writing.
 - `node run.cjs --fault` deliberately removes the echo tail. Expect exit **1** and `linear convolution tail mismatch`. Invalid arguments and regression failures also return 1. A successful run exits 0.
 
+### Optional fixed-point receiver
+
+Run `python -B experiments/fixed/run.py` for a CPU comparison. The [fixed-point experiment](experiments/fixed/README.md) also includes a SystemVerilog receiver, an Icarus replay and a deliberately faulty FFT. On a **24-frame subset** of the 384 above, the integer model and RTL agree on every decision. They make 1,454 bit errors versus 1,450 for branch search. Keep these overlapping sample sets separate. The original commands and figure use the full floating-point benchmark.
+
 ## Read the counters
 
 Each method receives the same IQ array. A wrong lock means acceptance with an incorrect start sample or an absolute frequency error over 100 Hz. A frame fails on rejection or any wrong bit. Each rejection erases all 3,360 bits. Only the scorer sees the true delay, frequency and transmitted bits.
