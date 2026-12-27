@@ -1,6 +1,6 @@
 # OFDM receiver lab
 
-[中文快速上手](QUICKSTART.zh-CN.md)
+[中文快速上手](QUICKSTART.zh-CN.md) · [Fixed-point model and RTL replay](experiments/fixed/README.md)
 
 How much search can an OFDM receiver skip before it starts missing frames? On 384 paired synthetic bursts, a branch search matched every bit decision of a dense search with **20,200 vs 662,400 candidates**. At +8,499 Hz it accepted only 6 of 16 bursts. Dense search accepted 10.
 
@@ -32,6 +32,11 @@ The first three commands check the signal model, failure paths, all fixed counts
 ### Optional fixed-point receiver
 
 Run `python -B experiments/fixed/run.py` for a CPU comparison. The [fixed-point experiment](experiments/fixed/README.md) also includes a SystemVerilog receiver, an Icarus replay and a deliberately faulty FFT. On a **24-frame subset** of the 384 above, the integer model and RTL agree on every decision. They make 1,454 bit errors versus 1,450 for branch search. Keep these overlapping sample sets separate. The original commands and figure use the full floating-point benchmark.
+
+### Compare missing data across receivers
+
+- [Streaming DSP RTL](https://github.com/speakershaha/streaming-dsp-rtl) drops an input at a four-word FIFO. A source index exposes a shifted decimation phase even when the filter keeps producing outputs. Here, the original transmitted bits expose errors after a successful lock.
+- [Lock-in measurement lab](https://github.com/speakershaha/lockin-measurement-lab) compares the same I/Q result with and without a recorded gap. Its [walkthrough](https://speakershaha.github.io/lockin/) shows why an independent record of accepted samples matters at the display.
 
 ## Read the counters
 
