@@ -86,6 +86,6 @@ Input is one interleaved Float64Array in I,Q order. The generator emits 2,936 co
 - [Input provenance and derivation](INPUTS.md) documents Tommy Ettinger's 2017 Mulberry32 C source, its CC0 1.0 dedication and its distribution limitations. The indexed JavaScript and Python implementations agree on all 443,264 words used by the fixed seed sets. The original dedication applies to the cited C work.
 - [MathWorks, M-PSK equations for M = 4](https://www.mathworks.com/help/comm/ug/analytical-expressions-used-in-berawgn-function-and-bit-error-rate-analysis-app.html) supplies the analytical QPSK reference. The numerical checks run without MATLAB.
 
-AI generated the implementation, tests, documentation and figure code and ran the simulations locally on CPU. Independent numerical checks use separate algorithms. The project owner has yet to reproduce the results independently. All inputs are synthetic. No field capture or hardware measurement was performed.
+AI generated the implementation, tests, documentation and figure code and ran the simulations locally on CPU. Independently reviewed and verified by the project author. Independent numerical checks use separate algorithms. All inputs are synthetic. No field capture or hardware measurement was performed.
 
 No project license has been selected.
